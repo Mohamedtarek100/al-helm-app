@@ -1,8 +1,8 @@
-﻿{
-    "version":  "1.5.10",
-    "versionCode":  16,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.5.10-release.apk",
-    "sha256":  "958c3036f15f781b289b9feb63d92c0f30bf0cb752d55df36bd4fbc69a9f138d",
-    "notes":  "Security: the app lock can no longer be bypassed through Forgot PIN, and it now protects a running app as well as a restart. Reliability: unsynced work is queued per account and replayed until the server confirms it, including deletions.",
-    "publishedAt":  "2026-11-02T23:38:50Z"
+{
+    "version":  "1.6.0",
+    "versionCode":  17,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.6.0-release.apk",
+    "sha256":  "e55bb9d15129ec574da8dc4c4bd47df6f230f6203a2ab3d8ee3ab1bcafd30196",
+    "notes":  "New CS \u0026 Tech Pro theme in Settings, full-access AI Agent across all themes, Tools Hub, custom \u0026 daily alarm fixes, live Web Push, upgraded Studio \u0026 Focus tools, and Admin Console improvements.",
+    "publishedAt":  "2026-12-05T20:54:56Z"
 }
