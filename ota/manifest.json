@@ -1,7 +1,7 @@
-{
-    "version":  "1.6.0",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/1.6.0/bundle.zip",
-    "checksum":  "76425a580a8c764c848fa0220cd886ba1d9eb121674d358e25f8a4514a30f956",
-    "message":  "CS \u0026 Tech Pro theme, full-access AI Agent, Tools Hub, alarm \u0026 notification fixes, upgraded Studio tools, and Admin Control Center enhancements.",
+﻿{
+    "message":  "Executive CS Pro accents \u0026 interactive SVG analytics, upgraded AI Agent (compound Arabic/English NLU, CS knowledge base, auto day-planning, memory \u0026 voice), Ctrl+K Command Palette, and 9-tool Pro Hub (Dev Utils, SM-2 Flashcards, Budget Tracker, CS Cheat Sheet).",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/1.7.0/bundle.zip",
+    "checksum":  "719d14ff6e882e8bcae21d734ec97811d68c3981632f71c090a2d8fcf317efdf",
+    "version":  "1.7.0",
     "session_key":  "builtin"
 }

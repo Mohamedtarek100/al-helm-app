@@ -1,8 +1,8 @@
-{
-    "version":  "1.6.0",
-    "versionCode":  17,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.6.0-release.apk",
-    "sha256":  "e55bb9d15129ec574da8dc4c4bd47df6f230f6203a2ab3d8ee3ab1bcafd30196",
-    "notes":  "New CS \u0026 Tech Pro theme in Settings, full-access AI Agent across all themes, Tools Hub, custom \u0026 daily alarm fixes, live Web Push, upgraded Studio \u0026 Focus tools, and Admin Console improvements.",
-    "publishedAt":  "2026-12-05T20:54:56Z"
+﻿{
+    "version":  "1.7.0",
+    "notes":  "Executive CS Pro 5 accent themes \u0026 real-data SVG analytics dashboards, supercharged AI Agent with compound Arabic/English commands, CS knowledge base, auto day-planning, memory \u0026 voice input, Ctrl+K Command Palette, and 9-tool Pro Hub.",
+    "publishedAt":  "2026-12-05T21:30:51Z",
+    "sha256":  "4c3ff06edd4070e1fc18024ad1122aa791593642056a3d7c1430d1cb9930cb62",
+    "versionCode":  18,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.7.0-release.apk"
 }
