@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.0",
-    "notes":  "Executive CS Pro 5 accent themes \u0026 real-data SVG analytics dashboards, supercharged AI Agent with compound Arabic/English commands, CS knowledge base, auto day-planning, memory \u0026 voice input, Ctrl+K Command Palette, and 9-tool Pro Hub.",
-    "publishedAt":  "2026-12-05T21:30:51Z",
-    "sha256":  "4c3ff06edd4070e1fc18024ad1122aa791593642056a3d7c1430d1cb9930cb62",
-    "versionCode":  18,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.7.0-release.apk"
+    "version":  "1.8.0",
+    "notes":  "Full-access Multi-Model AI Copilot (43 tools, 7 providers including free Groq/OpenRouter \u0026 local Ollama), Courses Hub (/courses), Automations Engine (/automations), Custom Ringtone Upload + Ringing Alarm Modal, Permissions Center, 40Hz Gamma Focus \u0026 12-Tool Pro Hub.",
+    "publishedAt":  "2026-12-05T22:46:06Z",
+    "sha256":  "7cf580caa48f256245c59e44fdf8e0323a63d46badc26b8d88036ff1dd8735a8",
+    "versionCode":  19,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.8.0-release.apk"
 }
