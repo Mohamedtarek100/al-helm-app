@@ -1,8 +1,8 @@
 {
-    "version":  "1.8.0",
-    "notes":  "Full-access Multi-Model AI Copilot (43 tools, 7 providers including free Groq/OpenRouter \u0026 local Ollama), Courses Hub (/courses), Automations Engine (/automations), Custom Ringtone Upload + Ringing Alarm Modal, Permissions Center, 40Hz Gamma Focus \u0026 12-Tool Pro Hub.",
-    "publishedAt":  "2026-12-05T22:46:06Z",
-    "sha256":  "7cf580caa48f256245c59e44fdf8e0323a63d46badc26b8d88036ff1dd8735a8",
-    "versionCode":  19,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.8.0-release.apk"
+    "version":  "1.8.1",
+    "versionCode":  20,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.8.1-release.apk",
+    "sha256":  "ee959eb7bc604d01c3b86fdaa403b09859740bfe608e3e2fd2d593bf7bfb5b04",
+    "publishedAt":  "2026-12-05T23:08:03Z",
+    "notes":  "Zero-Key Real AI Upgrade: Pollinations Free Real GPT (default, 43 tools, no API key), Puter.js Free Cloud AI (GPT-4o / Claude / DeepSeek), WebLLM Offline WebGPU LLM (Qwen2.5 / Llama 3.2), and 1-click engine switcher bar in AI Agent drawer."
 }
