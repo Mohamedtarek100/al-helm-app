@@ -1,8 +1,8 @@
 {
-    "version":  "1.8.1",
-    "versionCode":  20,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.8.1-release.apk",
-    "sha256":  "ee959eb7bc604d01c3b86fdaa403b09859740bfe608e3e2fd2d593bf7bfb5b04",
-    "publishedAt":  "2026-12-05T23:08:03Z",
-    "notes":  "Zero-Key Real AI Upgrade: Pollinations Free Real GPT (default, 43 tools, no API key), Puter.js Free Cloud AI (GPT-4o / Claude / DeepSeek), WebLLM Offline WebGPU LLM (Qwen2.5 / Llama 3.2), and 1-click engine switcher bar in AI Agent drawer."
+    "version":  "1.9.0",
+    "versionCode":  21,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-1.9.0-release.apk",
+    "sha256":  "f5845d425fc4af68210bf5d2d80e9c304880e78b92607ccf729535c7533a6c8c",
+    "publishedAt":  "2026-12-05T23:39:10Z",
+    "notes":  "Multimodal Super-Agent (54 Tools): Real Arabic/English PDF \u0026 File Generator (Download + Mobile Share), Image/PDF/Code Uploads, Principal Coder Mode + Live Sandbox Runner, Live App CSS \u0026 Custom Dashboard Widget Patcher, and Real GitHub Source Code Bridge."
 }

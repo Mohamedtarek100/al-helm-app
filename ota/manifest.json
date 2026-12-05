@@ -1,7 +1,7 @@
 {
-    "version":  "1.8.1",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/1.8.1/bundle.zip",
-    "checksum":  "1142f73629c9ee4dd746cb2723734f2e526b853c57dd667d62fcd9747385b2c0",
+    "version":  "1.9.0",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/1.9.0/bundle.zip",
+    "checksum":  "2c35ea8d17d0e6b65a9118b59519f21e360fde655c30b4d358a9e9579639166f",
     "session_key":  "builtin",
-    "message":  "Zero-Key Real AI Upgrade: Pollinations Free Real GPT default (43 tools, zero API key), Puter.js Free Cloud AI (GPT-4o / Claude / Gemini / DeepSeek), WebLLM Offline WebGPU LLM (Qwen2.5 / Llama 3.2), and 1-click AI engine switcher bar."
+    "message":  "Multimodal Super-Agent (54 Tools): Real Arabic/English PDF Generator, Image/PDF/Code File Uploads with Auto-Vision, Principal Coder Mode + Live Code Sandbox, Instant Live App CSS \u0026 Custom Widget Patcher, and GitHub Source Code Bridge."
 }
