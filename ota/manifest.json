@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.0",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.0.0/bundle.zip",
-    "checksum":  "e98c34948442b35be2423f63e8fa182434d1dd8b5e7ec085e073f1ffa3bd2e31",
+    "version":  "2.0.1",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.0.1/bundle.zip",
+    "checksum":  "530b95cb9b2e51fe5798680caf3ca2b5ef296f902fe8900d29505b09fa2ba7e3",
     "session_key":  "builtin",
-    "message":  "4uLife 2.0.0: Personal Trainable AI Brain (RAG Studio + Inline Teach + Custom Skills + Doc Feeding), Unlimited Local CPU Neural LLM (Wllama Qwen2.5/SmolLM2), Supabase Cloud AI Gateway, Fixed Puter \u0026 Pollinations, and 58 Full-App Tools."
+    "message":  "4uLife 2.0.1: Live Google Gemini 3.8 Flash Cloud AI enabled by default on Mobile \u0026 PC (Native 58-Tool Calling + Vision + Auto-Failover + Zero Cooldown + Zero Client Key!)."
 }
