@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.1",
-    "versionCode":  23,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.0.1-release.apk",
-    "sha256":  "5c6f0f9d4f797d3cae1328ad1b5701b867565fc35a3f1346fec6d7f1242a8df3",
-    "publishedAt":  "2026-12-06T00:42:18Z",
-    "notes":  "4uLife 2.0.1: Live Google Gemini 3.8 Flash Cloud AI default on Mobile \u0026 PC (Native 58-Tool Calling, Vision, Arabic/English PDF generation, Auto-Failover to 3.5 Flash \u0026 3.5 Flash Lite, Zero Cooldown, Zero Client Key!)."
+    "version":  "2.1.0",
+    "versionCode":  24,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.1.0-release.apk",
+    "sha256":  "b30db8ff9a6030f41690c3209f3590a1712c871db72437df3e936db983ae3912",
+    "publishedAt":  "2026-12-06T01:36:50Z",
+    "notes":  "4uLife 2.1.0: ChatGPT/Gemini AI Studio (Multi-Chats, 10-Model Gemini 4 + Groq 120B Switcher, Prompt Library, Markdown Tables), In-App PDF Reader, Strict Dream/CS Theme Isolation, Connected CS Pro \u0026 Native Android DeviceBridge (72 Tools: Contacts, Calls, SMS, WhatsApp, Email, Native Clock Alarms, Storage \u0026 Cache Cleaner)."
 }

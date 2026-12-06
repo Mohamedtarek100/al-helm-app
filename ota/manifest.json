@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.1",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.0.1/bundle.zip",
-    "checksum":  "530b95cb9b2e51fe5798680caf3ca2b5ef296f902fe8900d29505b09fa2ba7e3",
+    "version":  "2.1.0",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.1.0/bundle.zip",
+    "checksum":  "a9b330bded4db79b493176c2f4998d0cf4b3c00aed9d513b4f900f23a5b9ec44",
     "session_key":  "builtin",
-    "message":  "4uLife 2.0.1: Live Google Gemini 3.8 Flash Cloud AI enabled by default on Mobile \u0026 PC (Native 58-Tool Calling + Vision + Auto-Failover + Zero Cooldown + Zero Client Key!)."
+    "message":  "4uLife 2.1.0: ChatGPT/Gemini AI Studio (Multi-Chats + 10-Model Gemini 4 \u0026 Groq 120B Switcher), In-App PDF Reader, Clean Dream Theme Separation, Connected CS Pro \u0026 Native Android Mobile Control (72 Tools)!"
 }
