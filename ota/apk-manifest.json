@@ -1,8 +1,8 @@
 {
-    "version":  "2.2.0",
-    "versionCode":  26,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.2.0-release.apk",
-    "sha256":  "3f82e65648a17037b957ca61b81581cf64cc7ebef44d17272048675fabbd3445",
-    "publishedAt":  "2026-12-06T03:53:26Z",
-    "notes":  "4uLife 2.2.0 (versionCode 26): Flagship Dual-Theme AI Studio (Dream \u0026 CS Pro), 25 Crisp SVG Icons, 88 Omniscient Tools, Live Web Search + Sources, Real Python Cloud Execution, Interactive Charts, 3-Tab Library Vault, and Real Native Android Hardware Controls (Flashlight, Volume, Vibrate, Launch Any App, Timer, Calendar)!"
+    "version":  "2.3.0",
+    "versionCode":  27,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.3.0-release.apk",
+    "sha256":  "cc16ee95e98e83b293d42e2519d64c80f333141692a843ec7837cc6db82c8f13",
+    "publishedAt":  "2026-12-06T19:22:42Z",
+    "notes":  "4uLife 2.3.0 (versionCode 27): Native Ringing Android Alarm Engine (AlarmManager.setAlarmClock + USAGE_ALARM looping audio + lockscreen AlarmRingActivity + Reboot Restore), True Offline-First + Auto-Sync Queue, Dual-Theme Smart AI Whiteboard \u0026 CS Pro My Company Hub (94 AI Tools)!"
 }
