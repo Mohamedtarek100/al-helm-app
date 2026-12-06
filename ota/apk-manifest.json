@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.1",
-    "versionCode":  25,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.1.1-release.apk",
-    "sha256":  "40bc05fa75866051e38e882ce8d6ceaf140e89632e449fef8a108748dd954fd4",
-    "publishedAt":  "2026-12-06T02:12:36Z",
-    "notes":  "4uLife 2.1.1 (versionCode 25): ChatGPT/Gemini AI Studio with ALL 14 Live Cloud Models (Gemini 4 Hydrogen, Gemma 4 31B/26B 28.8K/day, Groq 120B/Qwen 3.8), In-App PDF Reader, Clean Theme Separation, Native Android Mobile Bridge (72 Tools) \u0026 Fixed Auto-OTA!"
+    "version":  "2.2.0",
+    "versionCode":  26,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.2.0-release.apk",
+    "sha256":  "3f82e65648a17037b957ca61b81581cf64cc7ebef44d17272048675fabbd3445",
+    "publishedAt":  "2026-12-06T03:53:26Z",
+    "notes":  "4uLife 2.2.0 (versionCode 26): Flagship Dual-Theme AI Studio (Dream \u0026 CS Pro), 25 Crisp SVG Icons, 88 Omniscient Tools, Live Web Search + Sources, Real Python Cloud Execution, Interactive Charts, 3-Tab Library Vault, and Real Native Android Hardware Controls (Flashlight, Volume, Vibrate, Launch Any App, Timer, Calendar)!"
 }

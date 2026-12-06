@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.1",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.1.1/bundle.zip",
-    "checksum":  "4e5073104e52039733106058c0f18d647b1d9005f9cbc95133586aa021f9c759",
+    "version":  "2.2.0",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.2.0/bundle.zip",
+    "checksum":  "367abe94cf899f54f7cbbcba8352488a50cfc2bbe54df74c89c7f88307036234",
     "session_key":  "builtin",
-    "message":  "4uLife 2.1.1: All 14 Cloud AI Models (Gemini 4, 3.8-3.5 Flash, 3.5 \u0026 3.1 Lite, Gemma 4 26B/31B 28.8K/d, Groq 120B/Qwen 3.8/ALLaM 2) + Fixed Android OTA + Live Dynamic Model Sync!"
+    "message":  "4uLife 2.2.0: Flagship Dual-Theme AI Studio (Dream \u0026 CS Pro), 25 Crisp SVG Icons, 88 Tools, Live Web Search + Clickable Sources, Real Python Cloud Execution, Interactive SVG Charts, 3-Tab Libraries Vault \u0026 Real Android Hardware Controls!"
 }
