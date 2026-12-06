@@ -1,7 +1,7 @@
 {
-    "version":  "1.9.0",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/1.9.0/bundle.zip",
-    "checksum":  "2c35ea8d17d0e6b65a9118b59519f21e360fde655c30b4d358a9e9579639166f",
+    "version":  "2.0.0",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.0.0/bundle.zip",
+    "checksum":  "e98c34948442b35be2423f63e8fa182434d1dd8b5e7ec085e073f1ffa3bd2e31",
     "session_key":  "builtin",
-    "message":  "Multimodal Super-Agent (54 Tools): Real Arabic/English PDF Generator, Image/PDF/Code File Uploads with Auto-Vision, Principal Coder Mode + Live Code Sandbox, Instant Live App CSS \u0026 Custom Widget Patcher, and GitHub Source Code Bridge."
+    "message":  "4uLife 2.0.0: Personal Trainable AI Brain (RAG Studio + Inline Teach + Custom Skills + Doc Feeding), Unlimited Local CPU Neural LLM (Wllama Qwen2.5/SmolLM2), Supabase Cloud AI Gateway, Fixed Puter \u0026 Pollinations, and 58 Full-App Tools."
 }
