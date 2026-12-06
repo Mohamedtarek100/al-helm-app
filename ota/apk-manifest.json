@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.0",
-    "versionCode":  24,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.1.0-release.apk",
-    "sha256":  "b30db8ff9a6030f41690c3209f3590a1712c871db72437df3e936db983ae3912",
-    "publishedAt":  "2026-12-06T01:36:50Z",
-    "notes":  "4uLife 2.1.0: ChatGPT/Gemini AI Studio (Multi-Chats, 10-Model Gemini 4 + Groq 120B Switcher, Prompt Library, Markdown Tables), In-App PDF Reader, Strict Dream/CS Theme Isolation, Connected CS Pro \u0026 Native Android DeviceBridge (72 Tools: Contacts, Calls, SMS, WhatsApp, Email, Native Clock Alarms, Storage \u0026 Cache Cleaner)."
+    "version":  "2.1.1",
+    "versionCode":  25,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.1.1-release.apk",
+    "sha256":  "40bc05fa75866051e38e882ce8d6ceaf140e89632e449fef8a108748dd954fd4",
+    "publishedAt":  "2026-12-06T02:12:36Z",
+    "notes":  "4uLife 2.1.1 (versionCode 25): ChatGPT/Gemini AI Studio with ALL 14 Live Cloud Models (Gemini 4 Hydrogen, Gemma 4 31B/26B 28.8K/day, Groq 120B/Qwen 3.8), In-App PDF Reader, Clean Theme Separation, Native Android Mobile Bridge (72 Tools) \u0026 Fixed Auto-OTA!"
 }
