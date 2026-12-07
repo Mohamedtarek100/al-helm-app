@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.1",
-    "versionCode":  28,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.3.1-release.apk",
-    "sha256":  "6b952d3f1249ce1391e62a308925b5c32448e97faad0f62bf74fec9614e5198b",
-    "publishedAt":  "2026-12-07T00:11:20Z",
-    "notes":  "4uLife 2.3.1 (versionCode 28): Fixed biometric fingerprint \u0026 PIN re-prompting when exiting the app, added biometric mutex + focus settle grace window, and honored Lock After idleMinutes setting!"
+    "version":  "2.4.0",
+    "versionCode":  29,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.4.0-release.apk",
+    "sha256":  "01db12b2616bf275669c9f09cd09031417b5bc5a0ea5c86caba6c65bd3d34ab0",
+    "publishedAt":  "2026-12-07T00:48:00Z",
+    "notes":  "4uLife 2.4.0 (versionCode 29): Unrestricted bulk AI actions + 1-tap Undo, Multi-Minute Deep Research, AI Image Generation \u0026 Editing Studio, and Infinite Pinch-Zoom Mobile Smart Whiteboard!"
 }
