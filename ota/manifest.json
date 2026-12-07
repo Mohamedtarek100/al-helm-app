@@ -1,7 +1,7 @@
 {
-    "version":  "2.4.0",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.4.0/bundle.zip",
-    "checksum":  "44bc02124957d7688402ce2fa1990739885b8b94a1bf03d15fe782ed300921ea",
+    "version":  "2.4.1",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.4.1/bundle.zip",
+    "checksum":  "db90b2ab1cd6ae3457396b80b435548a44b000b6224b17ac763ea8b8a1099f95",
     "session_key":  "builtin",
-    "message":  "4uLife 2.4.0: Unrestricted bulk AI control + Undo, Multi-Minute Deep Research, AI Image Create/Edit Studio \u0026 Infinite Mobile Smart Whiteboard!"
+    "message":  "4uLife 2.4.1: Fixed Whiteboard Add Task (+ Task HUD modal \u0026 touch-safe sticky buttons) + Edge-to-Edge Mobile HUD above bottom nav!"
 }

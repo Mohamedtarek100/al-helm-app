@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.0",
-    "versionCode":  29,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.4.0-release.apk",
-    "sha256":  "114c43461e4aae66fe76ec78d560ddbcec5a497a8fc5ab9da05c5f2bfe681ec5",
-    "publishedAt":  "2026-12-07T00:54:32Z",
-    "notes":  "4uLife 2.4.0 (versionCode 29): Unrestricted bulk AI actions + 1-tap Undo, Multi-Minute Deep Research, AI Image Generation \u0026 Editing Studio, and Infinite Pinch-Zoom Mobile Smart Whiteboard!"
+    "version":  "2.4.1",
+    "versionCode":  30,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.4.1-release.apk",
+    "sha256":  "2810518b3a611dd1a481cebf993682241437899eb9f72a2fb3d3b8ad6aaa6a70",
+    "publishedAt":  "2026-12-07T01:21:43Z",
+    "notes":  "4uLife 2.4.1 (versionCode 30): Fixed adding tasks from Smart Whiteboard + redesigned non-clipped floating mobile HUD \u0026 bottom dock above navigation bar."
 }
