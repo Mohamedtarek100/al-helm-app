@@ -2,7 +2,7 @@
     "version":  "2.4.1",
     "versionCode":  30,
     "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.4.1-release.apk",
-    "sha256":  "2810518b3a611dd1a481cebf993682241437899eb9f72a2fb3d3b8ad6aaa6a70",
-    "publishedAt":  "2026-12-07T01:21:43Z",
+    "sha256":  "01a86dcad44f16bd689f775ad2b825e6a4fdf959d8164b9afd946ed1c4c73750",
+    "publishedAt":  "2026-12-07T01:28:36Z",
     "notes":  "4uLife 2.4.1 (versionCode 30): Fixed adding tasks from Smart Whiteboard + redesigned non-clipped floating mobile HUD \u0026 bottom dock above navigation bar."
 }

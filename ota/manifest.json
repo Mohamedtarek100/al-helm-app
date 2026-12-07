@@ -1,7 +1,7 @@
 {
     "version":  "2.4.1",
     "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.4.1/bundle.zip",
-    "checksum":  "db90b2ab1cd6ae3457396b80b435548a44b000b6224b17ac763ea8b8a1099f95",
+    "checksum":  "ab3d7b0bbf4b3f0fe10d20671d3f9a4fe4be2140da60766fec5cabb91d5f5c37",
     "session_key":  "builtin",
     "message":  "4uLife 2.4.1: Fixed Whiteboard Add Task (+ Task HUD modal \u0026 touch-safe sticky buttons) + Edge-to-Edge Mobile HUD above bottom nav!"
 }
