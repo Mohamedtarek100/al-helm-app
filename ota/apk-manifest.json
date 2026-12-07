@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.0",
-    "versionCode":  27,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.3.0-release.apk",
-    "sha256":  "cc16ee95e98e83b293d42e2519d64c80f333141692a843ec7837cc6db82c8f13",
-    "publishedAt":  "2026-12-06T19:22:42Z",
-    "notes":  "4uLife 2.3.0 (versionCode 27): Native Ringing Android Alarm Engine (AlarmManager.setAlarmClock + USAGE_ALARM looping audio + lockscreen AlarmRingActivity + Reboot Restore), True Offline-First + Auto-Sync Queue, Dual-Theme Smart AI Whiteboard \u0026 CS Pro My Company Hub (94 AI Tools)!"
+    "version":  "2.3.1",
+    "versionCode":  28,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.3.1-release.apk",
+    "sha256":  "6b952d3f1249ce1391e62a308925b5c32448e97faad0f62bf74fec9614e5198b",
+    "publishedAt":  "2026-12-07T00:11:20Z",
+    "notes":  "4uLife 2.3.1 (versionCode 28): Fixed biometric fingerprint \u0026 PIN re-prompting when exiting the app, added biometric mutex + focus settle grace window, and honored Lock After idleMinutes setting!"
 }

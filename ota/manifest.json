@@ -1,7 +1,7 @@
 {
-    "version":  "2.3.0",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.3.0/bundle.zip",
-    "checksum":  "23d6900fe25fbffe4cffee2e0dcc0933014e1b11740e2afb923f70c67b594cc0",
+    "version":  "2.3.1",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.3.1/bundle.zip",
+    "checksum":  "b8ef2a2fd1b6d4504351fdac7bcb369f50959d56cd5ebeed2cabc597b500f75a",
     "session_key":  "builtin",
-    "message":  "4uLife 2.3.0: Real Ringing Android Alarm Engine \u0026 UI Overhaul, True Offline-First + Auto-Sync, Dual-Theme Smart AI Whiteboard (Handwriting Cleanup \u0026 Task Extraction) \u0026 CS Pro My Company Hub (94 AI Tools)!"
+    "message":  "4uLife 2.3.1: Fixed biometric fingerprint prompt popping up while exiting the app + LockGate idleMinutes \u0026 settle grace window!"
 }
