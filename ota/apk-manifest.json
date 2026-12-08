@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.1",
-    "versionCode":  30,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.4.1-release.apk",
-    "sha256":  "01a86dcad44f16bd689f775ad2b825e6a4fdf959d8164b9afd946ed1c4c73750",
-    "publishedAt":  "2026-12-07T01:28:36Z",
-    "notes":  "4uLife 2.4.1 (versionCode 30): Fixed adding tasks from Smart Whiteboard + redesigned non-clipped floating mobile HUD \u0026 bottom dock above navigation bar."
+    "version":  "2.5.0",
+    "versionCode":  31,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.5.0-release.apk",
+    "sha256":  "336b7ef20d9a0dc9ae3e69721c8275f25d33493add6b233a6c2d97c3d0942ff8",
+    "publishedAt":  "2026-12-08T23:55:04Z",
+    "notes":  "4uLife 2.5.0 (versionCode 31): Authentic ChatGPT Mobile UI, Context-Aware Deep Research, Continuous Auto-Learning AI Brain, Visual Diff App Code Control Studio, and Connected Apps Hub (Gmail, Outlook, WhatsApp, Facebook) + Android Notification Listener \u0026 Direct Reply."
 }

@@ -1,7 +1,7 @@
 {
-    "version":  "2.4.1",
-    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.4.1/bundle.zip",
-    "checksum":  "ab3d7b0bbf4b3f0fe10d20671d3f9a4fe4be2140da60766fec5cabb91d5f5c37",
+    "version":  "2.5.0",
+    "url":  "https://mohamedtarek100.github.io/al-helm-app/ota/2.5.0/bundle.zip",
+    "checksum":  "be73a4b5bf35c86f60fc5437643ef1f7893359e2093336ea3236cecb9f7d215d",
     "session_key":  "builtin",
-    "message":  "4uLife 2.4.1: Fixed Whiteboard Add Task (+ Task HUD modal \u0026 touch-safe sticky buttons) + Edge-to-Edge Mobile HUD above bottom nav!"
+    "message":  "4uLife 2.5.0: ChatGPT Mobile AI UI, Context-Aware Deep Research, Auto-Learn Brain, Visual Diff Code Control Studio \u0026 Gmail/Outlook/WhatsApp/Facebook + Android Notification Bridge!"
 }
