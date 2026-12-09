@@ -1,8 +1,8 @@
 {
-    "version":  "2.5.0",
-    "versionCode":  31,
-    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.5.0-release.apk",
-    "sha256":  "336b7ef20d9a0dc9ae3e69721c8275f25d33493add6b233a6c2d97c3d0942ff8",
-    "publishedAt":  "2026-12-08T23:55:04Z",
-    "notes":  "4uLife 2.5.0 (versionCode 31): Authentic ChatGPT Mobile UI, Context-Aware Deep Research, Continuous Auto-Learning AI Brain, Visual Diff App Code Control Studio, and Connected Apps Hub (Gmail, Outlook, WhatsApp, Facebook) + Android Notification Listener \u0026 Direct Reply."
+    "version":  "2.5.1",
+    "versionCode":  32,
+    "apkUrl":  "https://mohamedtarek100.github.io/al-helm-app/downloads/4ulife-2.5.1-release.apk",
+    "sha256":  "a54b90ff7700bd161f285a9d3253325ca7f925cbeff6c235596447a248ca4b72",
+    "publishedAt":  "2026-12-09T00:13:01Z",
+    "notes":  "4uLife 2.5.1 (versionCode 32): Google Play Protect compatibility fix (removed NotificationListenerService) while keeping 100% of v2.5.0 AI Studio, Context-Aware Deep Research, Auto-Learn Brain, Visual Diff Code Studio \u0026 Gmail/Outlook/WhatsApp/Facebook REST APIs."
 }
